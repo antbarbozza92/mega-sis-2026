@@ -1,0 +1,27 @@
+# Google Apps Script / clasp local config & credentials
+.clasp.json
+.clasprc.json
+
+# Environment variables & secrets
+.env
+.env.*
+
+# Dependencies
+node_modules/
+
+# Archives & backups
+*.zip
+*.tar.gz
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
